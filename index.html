@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Linxin Yang's research in mathematical optimization, machine learning, and efficient inference.">
+<title>Linxin Yang</title>
+<link rel="stylesheet" href="./style.css">
+<script src="./papers.js" defer></script><script src="./atlas.js" defer></script>
+</head>
+<body>
+<div class="frame">
+<header class="top">
+<a class="brand" href="#map">Linxin Yang <span class="zh" lang="zh">杨林鑫</span></a>
+<nav id="nav" aria-label="Main navigation"><a href="#map">Map</a><a href="#papers">Publications</a><a href="#cv">CV</a></nav>
+<a class="index" href="https://scholar.google.com/citations?user=tQmW5QQAAAAJ&amp;hl=en">Google Scholar</a>
+</header>
+<main id="app">
+<section id="mapPage" aria-label="Research atlas">
+ <div class="explorer">
+  <div class="mast"><h1>Linxin Yang</h1><p>My research focuses on <strong>learning to optimize (L2O)</strong> and <strong>AI infrastructure</strong> for efficient inference.</p></div>
+  <div class="game">
+   <section class="terrain" aria-label="Research map">
+    <div id="world" aria-label="Choose a research area"></div>
+    <div class="mapfooter"><span>Click a building to browse papers.</span><span class="keys" aria-label="Keyboard shortcuts"><kbd>1</kbd> <kbd>2</kbd> <kbd>3</kbd></span></div>
+   </section>
+   <aside class="briefing" id="sector" aria-label="Selected research area"></aside>
+  </div>
+ </div>
+ <div class="lower">
+  <section class="intro"><h2>About</h2><p>I received my PhD in Data Science from CUHK-Shenzhen in October 2026. Before that, I was a research assistant at the Shenzhen Research Institute of Big Data, working on machine learning and optimization.</p><div class="crosslinks"><a href="#cv">Academic CV</a><a href="https://scholar.google.com/citations?user=tQmW5QQAAAAJ&amp;hl=en">Google Scholar</a><a href="https://dblp.org/pid/297/9499.html">DBLP</a></div></section>
+  <section class="dispatch"><h2>Competition work</h2><ul class="awards-mini"><li><a href="#routing">IJCAI 2025 · Counterfactual Routing</a><span>Runner-up</span></li><li><a href="#paper/co">NeurIPS 2021 · ML4CO</a><span>1st, primal task</span></li></ul></section>
+ </div>
+</section>
+<section id="paperPage" hidden aria-label="Publications"></section>
+<section id="cvPage" hidden aria-label="Academic CV">
+<div class="over"><h1>Academic CV</h1><button class="button" id="print">Print CV</button></div>
+<div class="cv">
+<h2>Linxin Yang <span lang="zh">杨林鑫</span></h2>
+<p>Machine learning, mathematical optimization, and efficient inference.</p>
+<h3>Education</h3>
+<dl class="timeline">
+ <div><dt>2022–2026</dt><dd><strong>PhD, Data Science</strong><br>The Chinese University of Hong Kong, Shenzhen</dd></div>
+ <div><dt>2018–2020</dt><dd><strong>MS, Computer Science</strong><br>The George Washington University</dd></div>
+ <div><dt>2014–2018</dt><dd><strong>BS, Computer Science and Engineering</strong><br>The Ohio State University</dd></div>
+</dl>
+<h3>Research experience</h3>
+<dl class="timeline">
+ <div><dt>2026</dt><dd><strong>Mixed-precision inference for channel estimation</strong><br>Designed and implemented a mixed-precision scheme, staged quantization-aware training, and distillation for a neural channel estimator.</dd></div>
+ <div><dt>2025</dt><dd><strong>Optimization on Ascend 910B</strong><br>Developed and deployed algorithms for flexible job-shop scheduling and vehicle routing on an Ascend NPU.</dd></div>
+ <div><dt>2022–2023</dt><dd><strong>Reoptimizing large MILPs</strong><br>Built warm starts and primal heuristics for problems where constraints are added over time.</dd></div>
+ <div><dt>2021–2022</dt><dd><strong>Research Assistant, SRIBD</strong><br>Worked on machine learning and mathematical optimization at the Shenzhen Research Institute of Big Data.</dd></div>
+</dl>
+<h3>Research projects</h3>
+<p>Project participant, National Key R&amp;D Program of China</p>
+<ul>
+ <li><strong>Learning-to-Optimize Theory and Methods for 5G Networks.</strong> Co-authored <a href="https://proceedings.mlr.press/v235/li24ce.html">PDHG-Net (ICML 2024)</a>, which acknowledges support from the project.</li>
+ <li><strong>General Optimization Models, Theory, Algorithms, and Applications for Complex Systems.</strong></li>
+</ul>
+<h3>Awards</h3><ul><li>Runner-up, <a href="https://sites.google.com/view/crc25-ijcai/home">IJCAI 2025 Counterfactual Routing Competition</a>, team SRIBD-HWGTS</li><li>First place in the primal task, <a href="https://proceedings.mlr.press/v176/gasse22a.html">NeurIPS 2021 ML4CO Competition</a></li></ul>
+<h3>Selected publications</h3><ul id="cvPapers"></ul><a class="subtle cv-more" href="#papers">Browse the publication list</a>
+</div>
+</section>
+</main>
+<footer class="bottom"><span>Linxin Yang</span><a href="https://scholar.google.com/citations?user=tQmW5QQAAAAJ&amp;hl=en">Google Scholar</a></footer>
+</div>
+</body></html>
